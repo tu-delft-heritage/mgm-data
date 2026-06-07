@@ -1,0 +1,23 @@
+local_collection_id_prefix: "http://localhost:8000/"
+manifest_output_dir: "output/manifests"
+collection_output_dir: "output/collections"
+
+collections:
+  example_collection_id:                   # collection information matching the files found in ~/examples
+    label:
+      nl: "Test Collectie Titel"
+      en: "Test Collection Title"
+    information_location: "input/collections/example"  # the following files (summary, items) should be in this folder
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+    items: "collection1_items.csv"
+  example_collection_id2: # collection information matching the files found in ~/examples
+    label:
+      nl: "Test Collectie Titel"
+      en: "Test Collection Title"
+    information_location: "input/collections/example"  # the following files (summary, items) should be in this folder
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+    items: "collection2_items.csv"

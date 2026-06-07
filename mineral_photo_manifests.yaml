@@ -1,0 +1,12 @@
+local_manifest_id_prefix: http://localhost:8000/"
+
+manifest_info_csv: "input/manifests/example/test_subset_mineralen.csv"
+endpoint_csv: "input/manifests/example/endpoint_example.csv"
+
+output_dir: "output/manifests"
+
+urls:
+  home: "https://dlc.services/iiif-img/7/19"
+  home_v3: "https://dlc.services/iiif-img/v3/7/19"
+  thumbnail: "https://dlc.services/thumbs/7/19"
+  thumbnail_v3: "https://dlc.services/thumbs/v3/7/19"
