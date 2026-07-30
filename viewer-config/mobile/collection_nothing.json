@@ -1,0 +1,35 @@
+{
+  "options": {
+    "embedded": true,
+    "theme": "uv-theme-dark",
+    "headerPanelEnabled": false,
+    "footerPanelEnabled": false,
+    "leftPanelEnabled": true,
+    "rightPanelEnabled": false,
+    "navigatorEnabled": false,
+    "searchWithinEnabled": false,
+    "saveUserSettings": false,
+    "useArrowKeysToNavigate": false,
+    "overrideFullScreen": false,
+    "defaultToTreeIfCollection": true
+  },
+  "modules": {
+    "contentLeftPanel": {
+      "options": {
+        "panelOpen": false,
+        "thumbsEnabled": false,
+        "treeEnabled": true,
+        "pageModeEnabled": false,
+        "defaultToTreeEnabled": true,
+        "defaultToTreeIfGreaterThan": 0
+      }
+    },
+    "openSeadragonCenterPanel": {
+      "options": {
+        "requiredStatementEnabled": false,
+        "subtitleEnabled": false,
+        "titleEnabled": false
+      }
+    }
+  }
+}
