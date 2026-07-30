@@ -3,12 +3,8 @@ import os
 import pandas as pd
 import argparse
 
-from src.manifest_factory.collection_creation import create_collection, add_items_to_collection
+from mgm_processing.manifest_factory.collection_creation import create_collection, add_items_to_collection, save_collection
 
-
-def save_collection(collection, output_dir, id):
-    with open(os.path.join(output_dir, f"{id}.json"), "w") as f:
-        f.write(collection.json(indent=4))
 
 
 def main(cfg: dict):
