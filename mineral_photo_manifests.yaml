@@ -1,12 +1,13 @@
-local_manifest_id_prefix: http://localhost:8000/"
+local_manifest_id_prefix: "http://localhost:8000/output/manifests/DEBUG/"
 
-manifest_info_csv: "input/manifests/example/test_subset_mineralen.csv"
-endpoint_csv: "input/manifests/example/endpoint_example.csv"
+manifest_info_csv: "input/manifests/mineral_photos/26_07_07_export1.csv"
+endpoint_csv: "input/manifests/mineral_photos/26_07_07_export1_endpoints.csv"
+image_space: "39"
 
-output_dir: "output/manifests"
+output_dir: "output/manifests/DEBUG"
 
 urls:
-  home: "https://dlc.services/iiif-img/7/19"
-  home_v3: "https://dlc.services/iiif-img/v3/7/19"
-  thumbnail: "https://dlc.services/thumbs/7/19"
-  thumbnail_v3: "https://dlc.services/thumbs/v3/7/19"
+  home: "https://dlc.services/iiif-img/7/39"
+  home_v3: "https://dlc.services/iiif-img/v3/7/39"
+  thumbnail: "https://dlc.services/thumbs/7/39"
+  thumbnail_v3: "https://dlc.services/thumbs/v3/7/39"

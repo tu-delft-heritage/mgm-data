@@ -2,12 +2,17 @@ import yaml
 import os
 import pandas as pd
 import argparse
-
 from mgm_processing.manifest_factory.collection_creation import create_collection, add_items_to_collection, save_collection
 
 
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--config-file', type=str, help='Path to config file, may be in a different folder',
+                        default="collections.yaml")
+    args = parser.parse_args()
 
-def main(cfg: dict):
+    cfg = yaml.load(open(args.config_file, "r"), Loader=yaml.FullLoader)
+
     local_prefix = cfg["local_collection_id_prefix"]
     output_dir = cfg["collection_output_dir"]
 
@@ -35,9 +40,4 @@ def main(cfg: dict):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument('--config-file', type=str, help='Path to config file, may be in a different folder', default="collections.yaml")
-    args = parser.parse_args()
-
-    config = yaml.load(open(args.config_file, "r"), Loader=yaml.FullLoader)
-    main(config)
+    main()

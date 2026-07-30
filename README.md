@@ -14,12 +14,15 @@ _Developed using Python 3.11 on a Unix-based system (I have yet to debug all the
 
 1. Install Python 3.11
 2. Install the virtual environment
+
 ```commandline
 python -m venv .venv
 source .venv/bin/activate        # Linux/macOS
 # .venv\Scripts\activate         # Windows
 pip install -e .
 ```
+
+> **TODO** - update how to test locally in heritage site fork
 
 ### 1. Manifest creation
 
@@ -47,6 +50,32 @@ At the end, you should have the following:
 - `endpoint_csv` - the CSV returned from uploading the images to the image service
   - minimum necessary columns: `[Type, ID, Origin]`
 
+###### Preprocessing script - copying and citation addition
+
+The script `mgm_processing.preprocessing.mineral_photo_images.py` takes the `manifest_info.csv` file among other parameters to copy images to a new location named by inventory keys.
+It also adds a bibliographic citation column and saves the rename variable.
+
+To run it, for example for a folder of images in `input/images/mineral_photos/image_set`, run the following script:
+
+```text
+python3 -m mgm_processing.preprocessing.mineral_photo_images "input_csv.csv" "output_csv.csv" "input_dir" "output_dir" "log_csv" --new_info_only
+```
+
+The following is an example:
+```bash
+python3 -m mgm_processing.preprocessing.mineral_photo_images "input/images/mineral_photos/image_set_info.csv" "input/manifests/mineral_photos/image_set_info.csv" "input/images/mineral_photos/image_set" "output/images/image_set" "output/images/image_set_export_log.csv" 
+```
+
+For 'toegepaste mineralen':
+```bash
+python3 -m mgm_processing.preprocessing.mineral_photo_images "input/images/mineral_photos/toegepaste_mineralen.csv" "input/manifests/mineral_photos/toegepaste_mineralen.csv" "/Volumes/LaCie/mineralen database/Jan Sluiter/2016 09 22 TU Delft Science Center Kast Toegepaste Mineralen" "output/images/toegepaste_mineralen" "output/logs/toegepaste_mineralen.csv"
+```
+
+For Export 1 (07/07/26):
+```bash
+python3 -m mgm_processing.preprocessing.mineral_photo_images "input/images/mineral_photos/26_07_07_export1.csv" "input/manifests/mineral_photos/26_07_07_export1.csv" "/Volumes/LaCie/2 - mineraal_archief_data/2026_03_26_SAMENVOEGEN_selectie_c_26_6_7" "output/images/26_07_07_export1" "output/logs/26_07_07_export1.csv" -ni
+```
+
 ##### Manifest creation
 
 Once you have both CSV files, do the following to generate the manifest object files.
@@ -58,7 +87,12 @@ Once you have both CSV files, do the following to generate the manifest object f
 2. Run the following command from the project root.
 
 ```bash
-python main_mineral_manifest_creation.py --config-file YOUR_CONFIG_FILE_NAME.yaml
+python3 main_mineral_manifest_creation.py --config-file YOUR_CONFIG_FILE_NAME.yaml
+```
+
+EG, with `mineral_photo_manifests.yaml`
+```bash
+python3 main_mineral_manifest_creation.py --config-file mineral_photo_manifests.yaml
 ```
 
 ### 2. Collection creation
@@ -85,6 +119,12 @@ To generate collection objects, do the following:
 
 ```bash
 python main_collection_creation.py --config-file YOUR_CONFIG_FILE_NAME.yaml
+```
+
+For groups
+
+```bash
+python main_collection_creation.py --config-file groepen_collecties.yaml
 ```
 
 ### 3. Local debugging - viewing your collections/manifests

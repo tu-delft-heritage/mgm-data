@@ -23,7 +23,13 @@ def get_int_nat_nr(nat_nr) -> str:
         return nat_nr
 
 
-def main(cfg: dict):
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--config-file', type=str, help='Path to config file, may be in a different folder',
+                        default="mineral_photo_manifests.yaml")
+    args = parser.parse_args()
+
+    cfg = yaml.load(open(args.config_file, "r"), Loader=yaml.FullLoader)
 
     logging.basicConfig(filename="mineral_manifest_creation.log", level=logging.INFO)
     logger.info(f"Starting mineral manifest creation with config: {cfg}")
@@ -80,9 +86,4 @@ def main(cfg: dict):
     logger.info(f"Finished.")
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument('--config-file', type=str, help='Path to config file, may be in a different folder', default="mineral_photo_manifests.yaml")
-    args = parser.parse_args()
-
-    config = yaml.load(open(args.config_file, "r"), Loader=yaml.FullLoader)
-    main(config)
+    main()
