@@ -1,0 +1,41 @@
+local_collection_id_prefix: "http://localhost:8000/"
+manifest_output_dir: "output/manifests"
+collection_output_dir: "output/collections/26_09_10"
+
+collections:
+#  expeditieverslagen:
+#    label:
+#      nl: "Expeditieverslagen"
+#      en: "Expedition reports"
+#    information_location: "input/collections/expeditieverslagen"
+#    folder: "expeditions"
+#    summary:
+#      nl: "summary_nl.txt"
+#      en: "summary_en.txt"
+  excursiegidsen:
+    label:
+      nl: "Excursiegidsen"
+      en: "Excursion guides"
+    information_location: "input/collections/expeditieverslagen"
+    folder: "excursiegidsen"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  fotoboeken:
+    label:
+      nl: "Fotoboeken"
+      en: "Photo collections"
+    information_location: "input/collections/expeditieverslagen"
+    folder: "fotoboeken"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  collegewerkverslagen:
+    label:
+      nl: "Collegewerkverslagen"
+      en: "Coursework reports"
+    information_location: "input/collections/expeditieverslagen"
+    folder: "collegewerkverslagen"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"

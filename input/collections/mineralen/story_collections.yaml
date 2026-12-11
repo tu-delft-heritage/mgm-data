@@ -1,0 +1,14 @@
+local_collection_id_prefix: http://localhost:8000/
+manifest_output_dir: output/manifests
+collection_output_dir: output/collections/stories
+
+collections:
+  mineralen_gezondheid:
+    label:
+      nl: Mineralen en Gezondheid
+      en: Minerals and Health
+    information_location: input/collections/mineralen/stories/mineralen_gezondheid
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt

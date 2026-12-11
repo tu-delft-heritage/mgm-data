@@ -1,11 +1,15 @@
 import argparse
 from pathlib import Path
 import shutil
+from typing import Optional
+
 import pandas as pd
 import re
 from tqdm import tqdm
 import numpy as np
+import logging
 
+log = logging.getLogger(__name__)
 """
 Mineral photo copying script
 """
@@ -58,9 +62,11 @@ def format_nat_nr(df) -> pd.DataFrame:
     df["nat_nr"] = df["nat_nr"].str.replace('.0', '')
     return df
 
-def format_rename_string(name: str, mgm_nr: int, nat_nr: str) -> str:
+def format_rename_string(name: str, mgm_nr: int, nat_nr: str, rename: Optional[str] = None) -> str:
+    if rename is not None and isinstance(rename, str) and rename != "nan":
+        return rename
     components = []
-    if not np.isnan(mgm_nr): components.append(str(mgm_nr))
+    if (isinstance(mgm_nr, str) and not mgm_nr == "") or (not np.isnan(mgm_nr)): components.append(str(mgm_nr))
     if type(nat_nr) is str and nat_nr != "":
         nnat_nr = nat_nr.replace('RGM.', '')
         components.append(nnat_nr)
@@ -82,7 +88,10 @@ def copy_image(src: str, input_folder: Path,  rename: str, output_dir: Path) -> 
     old_path = input_folder / src
     no_occurrences = count_occurrences(output_dir, rename)
     new_path = output_dir / (rename + "_" + str(no_occurrences) + "." + src.split('.')[-1])
-    shutil.copy(old_path, new_path)
+    try:
+        shutil.copy(old_path, new_path)
+    except FileNotFoundError:
+        log.error(f"File {src} does not exist.")
     print(f"Copied {old_path} to {new_path}")
     return old_path, new_path
 
@@ -129,7 +138,10 @@ def main():
     df = format_nat_nr(df)
 
     print("Adding the following columns: 'rename' and 'bibliographic_citation'")
-    df['rename'] = df.apply(lambda row: format_rename_string(row['name'], row['mgm_nr'], row['nat_nr']), axis=1)
+    if 'rename_correct' in df.columns:
+        df['rename'] = df.apply(lambda row: format_rename_string(row['name'], row['mgm_nr'], row['nat_nr'], row["rename_correct"]), axis=1)
+    else:
+        df['rename'] = df.apply(lambda row: format_rename_string(row['name'], row['mgm_nr'], row['nat_nr']), axis=1)
     df['bibliographicCitation'] = df['name'].apply(bibliographic_citation)
 
     print('Checking list formats')

@@ -2,7 +2,12 @@ import yaml
 import os
 import pandas as pd
 import argparse
-from mgm_processing.manifest_factory.collection_creation import create_collection, add_items_to_collection, save_collection
+from mgm_processing.manifest_factory.collection_creation import (
+    create_collection,
+    add_items_to_collection,
+    add_manifests_from_folder,
+    save_collection,
+)
 
 
 def main():
@@ -30,12 +35,16 @@ def main():
 
     # then add the items
     for id, config in cfg['collections'].items():
-        items_filepath = str(os.path.join(config['information_location'], config['items']))
         collection = collections[id]
-        items = pd.read_csv(items_filepath)
-        # manifest_folder = os.path.join(local_prefix, cfg['manifest_output_dir'])
-        add_items_to_collection(collection, items, collections, cfg['manifest_output_dir'],
-                                cfg['collection_output_dir'])
+        if 'items' not in config and 'folder' in config:
+            # no explicit item list: add every manifest inside the given folder
+            add_manifests_from_folder(collection, config['folder'], cfg['manifest_output_dir'])
+        else:
+            items_filepath = str(os.path.join(config['information_location'], config['items']))
+            items = pd.read_csv(items_filepath)
+            # manifest_folder = os.path.join(local_prefix, cfg['manifest_output_dir'])
+            add_items_to_collection(collection, items, collections, cfg['manifest_output_dir'],
+                                    cfg['collection_output_dir'])
         save_collection(collection, output_dir, id)
 
 

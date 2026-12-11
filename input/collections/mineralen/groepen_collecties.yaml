@@ -1,0 +1,103 @@
+local_collection_id_prefix: http://localhost:8000/
+manifest_output_dir: output/manifests/export1
+collection_output_dir: output/collections
+collections:
+  zonder_classificatie:
+    label:
+      nl: Mineralen zonder classificatie
+      en: Minerals without a classification
+    information_location: input/collections/mineralen/groepen/group_0
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  group_1:
+    label:
+      nl: Groep 1
+      en: Group 1
+    information_location: input/collections/mineralen/groepen/group_1
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  group_2:
+    label:
+      nl: Groep 2
+      en: Group 2
+    information_location: input/collections/mineralen/groepen/group_2
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  group_3:
+    label:
+      nl: Groep 3
+      en: Group 3
+    information_location: input/collections/mineralen/groepen/group_3
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  group_4:
+    label:
+      nl: Groep 4
+      en: Group 4
+    information_location: input/collections/mineralen/groepen/group_4
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  group_5:
+    label:
+      nl: Groep 5
+      en: Group 5
+    information_location: input/collections/mineralen/groepen/group_5
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  group_6:
+    label:
+      nl: Groep 6
+      en: Group 6
+    information_location: input/collections/mineralen/groepen/group_6
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  group_7:
+    label:
+      nl: Groep 7
+      en: Group 7
+    information_location: input/collections/mineralen/groepen/group_7
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  group_8:
+    label:
+      nl: Groep 8
+      en: Group 8
+    information_location: input/collections/mineralen/groepen/group_8
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  group_9:
+    label:
+      nl: Groep 9
+      en: Group 9
+    information_location: input/collections/mineralen/groepen/group_9
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  collection_by_groups:
+    label:
+      nl: Mineralen door Nickel Strunz classificatie
+      en: Minerals by Nickel Strunz classification
+    information_location: input/collections/mineralen/groepen
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+    items: collection_items.csv

@@ -1,0 +1,97 @@
+INFO:__main__:Starting mineral manifest creation with config: {'local_manifest_id_prefix': 'http://localhost:8000/', 'manifest_info_csv': 'input/manifests/mineral_photos/26_07_07_export1.csv', 'endpoint_csv': 'input/manifests/mineral_photos/26_07_07_export1_endpoints.csv', 'image_space': '39', 'output_dir': 'output/manifests/export1', 'urls': {'home': 'https://dlc.services/iiif-img/7/39', 'home_v3': 'https://dlc.services/iiif-img/v3/7/39', 'thumbnail': 'https://dlc.services/thumbs/7/39', 'thumbnail_v3': 'https://dlc.services/thumbs/v3/7/39'}}
+INFO:__main__:Loading endpoints...
+INFO:__main__:Loading mineral info.
+WARNING:root:Creation of canvas failed for following UUID: 0a0c2cfa-9ed3-4c2d-b4dd-e858798370b1
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/0a0c2cfa-9ed3-4c2d-b4dd-e858798370b1/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for 0a0c2cfa-9ed3-4c2d-b4dd-e858798370b1 image no. 1
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['1179_859494_galeniet_wurtziet']
+WARNING:__main__:Manifest creation failed for ['1179_859494_galeniet_wurtziet'] unsuccessful.
+WARNING:root:Creation of canvas failed for following UUID: 56f80b29-aea3-42e2-a853-d4643586c71b
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/56f80b29-aea3-42e2-a853-d4643586c71b/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for 56f80b29-aea3-42e2-a853-d4643586c71b image no. 2
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['1289_859488_wulfeniet']
+WARNING:__main__:Manifest creation failed for ['1289_859488_wulfeniet'] unsuccessful.
+WARNING:root:Creation of canvas failed for following UUID: 258abc91-77c2-49fc-bc78-19551ae35684
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/258abc91-77c2-49fc-bc78-19551ae35684/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for 258abc91-77c2-49fc-bc78-19551ae35684 image no. 1
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['1950_852219_cassiteriet']
+WARNING:__main__:Manifest creation failed for ['1950_852219_cassiteriet'] unsuccessful.
+WARNING:root:Creation of canvas failed for following UUID: 0ec59d73-87cb-47a5-8d08-d0281be7cbd8
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/0ec59d73-87cb-47a5-8d08-d0281be7cbd8/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for 0ec59d73-87cb-47a5-8d08-d0281be7cbd8 image no. 1
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['9592_852080_gedegen_koper_calciet_melafier']
+WARNING:__main__:Manifest creation failed for ['9592_852080_gedegen_koper_calciet_melafier'] unsuccessful.
+WARNING:root:Creation of canvas failed for following UUID: 6a4b6dee-fde3-4ace-aae1-d655e3dce6ee
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/6a4b6dee-fde3-4ace-aae1-d655e3dce6ee/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for 6a4b6dee-fde3-4ace-aae1-d655e3dce6ee image no. 2
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['12769_859797_taconiet_geband_ijzererts']
+WARNING:__main__:Manifest creation failed for ['12769_859797_taconiet_geband_ijzererts'] unsuccessful.
+WARNING:root:Creation of canvas failed for following UUID: b321d8a9-0478-4fa6-a987-739510d66558
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/b321d8a9-0478-4fa6-a987-739510d66558/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for b321d8a9-0478-4fa6-a987-739510d66558 image no. 1
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['15894_cassiteriet']
+WARNING:__main__:Manifest creation failed for ['15894_cassiteriet'] unsuccessful.
+INFO:__main__:Finished.
+
+INFO:__main__:Starting mineral manifest creation with config: {'local_manifest_id_prefix': 'http://localhost:8000/output/manifests/export1', 'manifest_info_csv': 'input/manifests/mineral_photos/26_07_07_export1.csv', 'endpoint_csv': 'input/manifests/mineral_photos/26_07_07_export1_endpoints.csv', 'image_space': '39', 'output_dir': 'output/manifests/export1', 'urls': {'home': 'https://dlc.services/iiif-img/7/39', 'home_v3': 'https://dlc.services/iiif-img/v3/7/39', 'thumbnail': 'https://dlc.services/thumbs/7/39', 'thumbnail_v3': 'https://dlc.services/thumbs/v3/7/39'}}
+INFO:__main__:Loading endpoints...
+INFO:__main__:Loading mineral info.
+INFO:__main__:Starting mineral manifest creation with config: {'local_manifest_id_prefix': 'http://localhost:8000/output/manifests/export1/', 'manifest_info_csv': 'input/manifests/mineral_photos/26_07_07_export1.csv', 'endpoint_csv': 'input/manifests/mineral_photos/26_07_07_export1_endpoints.csv', 'image_space': '39', 'output_dir': 'output/manifests/export1', 'urls': {'home': 'https://dlc.services/iiif-img/7/39', 'home_v3': 'https://dlc.services/iiif-img/v3/7/39', 'thumbnail': 'https://dlc.services/thumbs/7/39', 'thumbnail_v3': 'https://dlc.services/thumbs/v3/7/39'}}
+INFO:__main__:Loading endpoints...
+INFO:__main__:Loading mineral info.
+WARNING:root:Creation of canvas failed for following UUID: 0a0c2cfa-9ed3-4c2d-b4dd-e858798370b1
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/0a0c2cfa-9ed3-4c2d-b4dd-e858798370b1/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for 0a0c2cfa-9ed3-4c2d-b4dd-e858798370b1 image no. 1
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['1179_859494_galeniet_wurtziet']
+WARNING:__main__:Manifest creation failed for ['1179_859494_galeniet_wurtziet'] unsuccessful.
+WARNING:root:Creation of canvas failed for following UUID: 56f80b29-aea3-42e2-a853-d4643586c71b
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/56f80b29-aea3-42e2-a853-d4643586c71b/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for 56f80b29-aea3-42e2-a853-d4643586c71b image no. 2
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['1289_859488_wulfeniet']
+WARNING:__main__:Manifest creation failed for ['1289_859488_wulfeniet'] unsuccessful.
+WARNING:root:Creation of canvas failed for following UUID: 258abc91-77c2-49fc-bc78-19551ae35684
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/258abc91-77c2-49fc-bc78-19551ae35684/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for 258abc91-77c2-49fc-bc78-19551ae35684 image no. 1
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['1950_852219_cassiteriet']
+WARNING:__main__:Manifest creation failed for ['1950_852219_cassiteriet'] unsuccessful.
+INFO:__main__:Starting mineral manifest creation with config: {'local_manifest_id_prefix': 'http://localhost:8000/output/manifests/export1/', 'manifest_info_csv': 'input/manifests/mineral_photos/26_07_07_export1.csv', 'endpoint_csv': 'input/manifests/mineral_photos/26_07_07_export1_endpoints.csv', 'image_space': '39', 'output_dir': 'output/manifests/export1', 'urls': {'home': 'https://dlc.services/iiif-img/7/39', 'home_v3': 'https://dlc.services/iiif-img/v3/7/39', 'thumbnail': 'https://dlc.services/thumbs/7/39', 'thumbnail_v3': 'https://dlc.services/thumbs/v3/7/39'}}
+INFO:__main__:Loading endpoints...
+INFO:__main__:Loading mineral info.
+WARNING:root:Creation of canvas failed for following UUID: 0a0c2cfa-9ed3-4c2d-b4dd-e858798370b1
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/0a0c2cfa-9ed3-4c2d-b4dd-e858798370b1/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for 0a0c2cfa-9ed3-4c2d-b4dd-e858798370b1 image no. 1
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['1179_859494_galeniet_wurtziet']
+WARNING:__main__:Manifest creation failed for ['1179_859494_galeniet_wurtziet'] unsuccessful.
+WARNING:root:Creation of canvas failed for following UUID: 56f80b29-aea3-42e2-a853-d4643586c71b
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/56f80b29-aea3-42e2-a853-d4643586c71b/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for 56f80b29-aea3-42e2-a853-d4643586c71b image no. 2
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['1289_859488_wulfeniet']
+WARNING:__main__:Manifest creation failed for ['1289_859488_wulfeniet'] unsuccessful.
+WARNING:root:Creation of canvas failed for following UUID: 258abc91-77c2-49fc-bc78-19551ae35684
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/258abc91-77c2-49fc-bc78-19551ae35684/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for 258abc91-77c2-49fc-bc78-19551ae35684 image no. 1
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['1950_852219_cassiteriet']
+WARNING:__main__:Manifest creation failed for ['1950_852219_cassiteriet'] unsuccessful.
+WARNING:root:Creation of canvas failed for following UUID: 0ec59d73-87cb-47a5-8d08-d0281be7cbd8
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/0ec59d73-87cb-47a5-8d08-d0281be7cbd8/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for 0ec59d73-87cb-47a5-8d08-d0281be7cbd8 image no. 1
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['9592_852080_gedegen_koper_calciet_melafier']
+WARNING:__main__:Manifest creation failed for ['9592_852080_gedegen_koper_calciet_melafier'] unsuccessful.
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:No images found for 286, images = ['15413']
+0    10073_1058416
+1     10135_856736
+2     1030_1041685
+3     1038_1041707
+4     1054_1041745
+Name: rename, dtype: str
+WARNING:mgm_processing.manifest_factory.manifest_creator:NO ITEMS FOUND in endpoints - ['15413_limoniet']
+Item series = 
+   image uuid SC_url type file rename
+0  15413  NaN    NaN  NaN  NaN    NaN
+WARNING:__main__:Manifest creation failed for ['15413_limoniet'] unsuccessful.
+WARNING:root:Creation of canvas failed for following UUID: b321d8a9-0478-4fa6-a987-739510d66558
+Error: 404 Client Error: Not Found for url: https://dlc.services/iiif-img/7/39/b321d8a9-0478-4fa6-a987-739510d66558/info.json
+WARNING:mgm_processing.manifest_factory.mineral_photo_manifest:Could not create canvas for b321d8a9-0478-4fa6-a987-739510d66558 image no. 1
+WARNING:mgm_processing.manifest_factory.manifest_creator:>> Not creating manifest ['15894_cassiteriet']
+WARNING:__main__:Manifest creation failed for ['15894_cassiteriet'] unsuccessful.
+INFO:__main__:Finished.

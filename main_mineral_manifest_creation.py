@@ -73,6 +73,8 @@ def main():
         manifest = MineralPhotoManifest().create_manifest(row, endpoints, cfg['urls'], f"{cfg['local_manifest_id_prefix']}{name}")
         if not manifest:
             logger.warning(f"Manifest creation failed for {row['rename']} unsuccessful.")
+            print(f"manifest creation failed for {row['rename']}.")
+            break
             continue
         # # item length check
         # no_pictures = len(row["filename"])

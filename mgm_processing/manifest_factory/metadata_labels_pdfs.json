@@ -1,0 +1,150 @@
+{
+  "expeditieverslagen": {
+    "full_name": {
+      "nl": "Volledige titel",
+      "en": "Full title"
+    },
+    "location": {
+      "nl": "Locatie",
+      "en": "Location"
+    },
+    "country": {
+      "nl": "Land",
+      "en": "Country"
+    },
+    "dates": {
+      "nl": "Datum expeditie",
+      "en": "Expedition dates"
+    },
+    "head_researcher": {
+      "nl": "Hoofdonderzoeker",
+      "en": "Head researcher"
+    },
+    "report_date": {
+      "nl": "Datum rapport",
+      "en": "Report date"
+    },
+    "description": {
+      "nl": "Beschrijving",
+      "en": "Description"
+    },
+    "rights": {
+      "nl": "Rechten",
+      "en": "Rights"
+    }
+  },
+  "fotoboeken": {
+    "name": {
+      "nl": "Naam",
+      "en": "Name"
+    },
+    "location": {
+      "nl": "Locatie",
+      "en": "Location"
+    },
+    "year": {
+      "nl": "Jaar",
+      "en": "Year"
+    },
+    "description": {
+      "nl": "Beschrijving",
+      "en": "Description"
+    },
+    "id": {
+      "nl": "Inventarisnummer",
+      "en": "Inventory number"
+    },
+    "rights": {
+      "nl": "Rechten",
+      "en": "Rights"
+    }
+  },
+  "collegewerkverslagen": {
+    "name": {
+      "nl": "Volledige naam",
+      "en": "Full name"
+    },
+    "year": {
+      "nl": "Jaar",
+      "en": "Year"
+    },
+    "location": {
+      "nl": "Locatie",
+      "en": "Location"
+    },
+    "country": {
+      "nl": "Land",
+      "en": "Country"
+    },
+    "dates": {
+      "nl": "Datum expeditie",
+      "en": "Expedition dates"
+    },
+    "head_researcher": {
+      "nl": "Professor",
+      "en": "Professor"
+    },
+    "author": {
+      "nl": "Auteur",
+      "en": "Author"
+    },
+    "description": {
+      "nl": "Beschrijving",
+      "en": "Description"
+    },
+    "ID": {
+      "nl": "Inventarisnummer",
+      "en": "Inventory number"
+    },
+    "rights": {
+      "nl": "Rechten",
+      "en": "Rights"
+    }
+  },
+  "excursiegidsen": {
+    "name": {
+      "nl": "Volledige titel",
+      "en": "Full title"
+    },
+    "year": {
+      "nl": "Jaar",
+      "en": "Year"
+    },
+    "location": {
+      "nl": "Locatie",
+      "en": "Location"
+    },
+    "country": {
+      "nl": "Land",
+      "en": "Country"
+    },
+    "dates": {
+      "nl": "Datum expeditie",
+      "en": "Expedition dates"
+    },
+    "head_researcher": {
+      "nl": "Hoofdonderzoeker(s)",
+      "en": "Head researcher(s)"
+    },
+    "report_date": {
+      "nl": "Datum rapport",
+      "en": "Report date"
+    },
+    "description": {
+      "nl": "Beschrijving",
+      "en": "Description"
+    },
+    "author": {
+      "nl": "Auteur verslag",
+      "en": "Author of report"
+    },
+    "note": {
+      "nl": "Aantekeningen",
+      "en": "Notes"
+    },
+    "rights": {
+      "nl": "Rechten",
+      "en": "Rights"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Folders containing images under specific license from the TU Delft Science Centre
 ./input/content
-./output/content
+./output/images
 
 # general project files
 .idea

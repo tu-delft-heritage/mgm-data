@@ -6,7 +6,8 @@ from iiif_prezi3 import Manifest, Canvas, KeyValueString
 
 def unlist(l: str) -> list[str]:
     """ Helper for annoying CSV read from Pandas """
-    res = l.replace("'", "").replace("[", "").replace("]", "").split(", ")
+    res = l.replace("'", "").replace("[", "").replace("]", "").split(",")
+    res = [r.strip() for r in res]
     return res
 
 def is_missing(v) -> bool:
@@ -94,7 +95,7 @@ def create_image_canvas(manifest: Manifest, uuid: str, i: int, urls: dict, logge
             rights="https://creativecommons.org/licenses/by-nc-nd/4.0/",
             requiredStatement=KeyValueString(
                 label="Attribution",
-                value="<span>TU Delft Science Centre. <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/\">CC BY-NC-ND 4.0</a> <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/\" title=\"CC BY-NC-ND 4.0\"><img mgm_processing=\"https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png\"/></a></span>"
+                value="<span>TU Delft Science Centre. <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/\">CC BY-NC-ND 4.0</a> <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/\" title=\"CC BY-NC-ND 4.0\"><img src=\"https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png\"/></a></span>"
             )
         )
         sizes = canvas.set_hwd_from_iiif(

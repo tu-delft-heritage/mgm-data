@@ -1,6 +1,6 @@
 local_collection_id_prefix: "http://localhost:8000/"
 manifest_output_dir: "output/manifests"
-collection_output_dir: "output/collections"
+collection_output_dir: "output/collections/26_09_10"
 
 collections:
 #  example_collection_id:                   # collection information matching the files found in ~/examples
@@ -12,21 +12,141 @@ collections:
 #      nl: "summary_nl.txt"
 #      en: "summary_en.txt"
 #    items: "collection1_items.csv"
-#  all_minerals:
-#    label:
-#      nl: "Volledige Digitale Collectie Mineralogisch Geologisch Museum"
-#      en: "Full Digital Collection MGM"
-#    information_location: "input/collections/mineralen/all_minerals"
-#    summary:
-#      nl: "summary_nl.txt"
-#      en: "summary_en.txt"
-#    items: "collection_items.csv"
+  all_minerals:
+    label:
+      nl: "Volledige Mineralen Collectie Mineralogisch Geologisch Museum"
+      en: "Full Mineral Collection Mineralogical Geological Museum"
+    information_location: "input/collections/mineralen/all_minerals"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+    items: "collection_items.csv"
   toegepaste_mineralen:
     label:
       nl: "Toegepaste mineralen"
       en: "Applied Minerals"
     information_location: "input/collections/mineralen/toegepaste_mineralen"
+    folder: "output/manifests/tg_new"
     summary:
       nl: "summary_nl.txt"
       en: "summary_en.txt"
+  gowan: # done
+    label:
+      nl: "Gowan collectie (DEBUG)"
+      en: "Gowan collection (DEBUG)"
+    information_location: "input/collections/mineralen/debugging/gowan"
+    folder: "output/manifests/gowan"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+
+
+  group_0:
+    label:
+      nl: "Mineralen en Ertsen zonder Strunz Classificatie"
+      en: "Minerals and Ores without Strunz Classification"
+    information_location: "input/collections/mineralen/groepen/groep_0"
     items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  group_1:
+    label:
+      nl: "Strunz Groep 1"
+      en: "Strunz Group 1"
+    information_location: "input/collections/mineralen/groepen/groep_1"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  group_2:
+    label:
+      nl: "Strunz Groep 2"
+      en: "Strunz Group 2"
+    information_location: "input/collections/mineralen/groepen/groep_2"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  group_3:
+    label:
+      nl: "Strunz Groep 3"
+      en: "Strunz Group 3"
+    information_location: "input/collections/mineralen/groepen/groep_3"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  group_4:
+    label:
+      nl: "Strunz Groep 4"
+      en: "Strunz Group 4"
+    information_location: "input/collections/mineralen/groepen/groep_4"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  group_5:
+    label:
+      nl: "Strunz Groep 5"
+      en: "Strunz Group 5"
+    information_location: "input/collections/mineralen/groepen/groep_5"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  group_6:
+    label:
+      nl: "Strunz Groep 6"
+      en: "Strunz Group 6"
+    information_location: "input/collections/mineralen/groepen/groep_6"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  group_7:
+    label:
+      nl: "Strunz Groep 7"
+      en: "Strunz Group 7"
+    information_location: "input/collections/mineralen/groepen/groep_7"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  group_8:
+    label:
+      nl: "Strunz Groep 8"
+      en: "Strunz Group 8"
+    information_location: "input/collections/mineralen/groepen/groep_8"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  group_9:
+    label:
+      nl: "Strunz Groep 9"
+      en: "Strunz Group 9"
+    information_location: "input/collections/mineralen/groepen/groep_9"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  by_group:
+    label:
+      nl: "Mineraalcollectie per Strunz Classificatie Groep"
+      en: "Mineralcollection per Strunz Classification Group"
+    information_location: "input/collections/mineralen/groepen"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+
+#  mineralen_gezondheid:
+#    label:
+#      nl: Mineralen en Gezondheid
+#      en: Minerals and Health
+#    information_location: input/collections/mineralen/stories/mineralen_gezondheid
+#    items: collection_items.csv
+#    summary:
+#      nl: summary_nl.txt
+#      en: summary_en.txt

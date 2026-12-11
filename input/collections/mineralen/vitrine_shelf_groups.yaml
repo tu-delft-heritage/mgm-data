@@ -1,0 +1,49 @@
+local_collection_id_prefix: http://localhost:8000/
+manifest_output_dir: output/manifests
+collection_output_dir: output/collections/26_09_10
+collections:
+  vitrine_13ab:
+    label:
+      nl: Vitrine 13A + 13B
+      en: Display case 13A + 13B
+    information_location: input/collections/mineralen/vitrine_shelf_groups/vitrine_13ab
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_13cd:
+    label:
+      nl: Vitrine 13C + 13D
+      en: Display case 13C + 13D
+    information_location: input/collections/mineralen/vitrine_shelf_groups/vitrine_13cd
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_2ab:
+    label:
+      nl: Vitrine 2A + 2B
+      en: Display case 2A + 2B
+    information_location: input/collections/mineralen/vitrine_shelf_groups/vitrine_2ab
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_2cd:
+    label:
+      nl: Vitrine 2C + 2D
+      en: Display case 2C + 2D
+    information_location: input/collections/mineralen/vitrine_shelf_groups/vitrine_2cd
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_1cd:
+    label:
+      nl: Vitrine 1C + 1D
+      en: Display case 1C + 1D
+    information_location: input/collections/mineralen/vitrine_shelf_groups/vitrine_1cd
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt

@@ -1,0 +1,265 @@
+local_collection_id_prefix: http://localhost:8000/
+manifest_output_dir: output/manifests
+collection_output_dir: output/collections/26_09_10
+collections:
+  vitrine_1:
+    label:
+      nl: Vitrine 1
+      en: Display case 1
+    information_location: input/collections/mineralen/vitrines/vitrine_1
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_2:
+    label:
+      nl: Vitrine 2
+      en: Display case 2
+    information_location: input/collections/mineralen/vitrines/vitrine_2
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_3:
+    label:
+      nl: Vitrine 3
+      en: Display case 3
+    information_location: input/collections/mineralen/vitrines/vitrine_3
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_4:
+    label:
+      nl: Vitrine 4
+      en: Display case 4
+    information_location: input/collections/mineralen/vitrines/vitrine_4
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_5:
+    label:
+      nl: Vitrine 5
+      en: Display case 5
+    information_location: input/collections/mineralen/vitrines/vitrine_5
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_6:
+    label:
+      nl: Vitrine 6
+      en: Display case 6
+    information_location: input/collections/mineralen/vitrines/vitrine_6
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_7:
+    label:
+      nl: Vitrine 7
+      en: Display case 7
+    information_location: input/collections/mineralen/vitrines/vitrine_7
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_8:
+    label:
+      nl: Vitrine 8
+      en: Display case 8
+    information_location: input/collections/mineralen/vitrines/vitrine_8
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_9:
+    label:
+      nl: Vitrine 9
+      en: Display case 9
+    information_location: input/collections/mineralen/vitrines/vitrine_9
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_10:
+    label:
+      nl: Vitrine 10
+      en: Display case 10
+    information_location: input/collections/mineralen/vitrines/vitrine_10
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_11:
+    label:
+      nl: Vitrine 11
+      en: Display case 11
+    information_location: input/collections/mineralen/vitrines/vitrine_11
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_12:
+    label:
+      nl: Vitrine 12
+      en: Display case 12
+    information_location: input/collections/mineralen/vitrines/vitrine_12
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_13:
+    label:
+      nl: Vitrine 13
+      en: Display case 13
+    information_location: input/collections/mineralen/vitrines/vitrine_13
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_14:
+    label:
+      nl: Vitrine 14
+      en: Display case 14
+    information_location: input/collections/mineralen/vitrines/vitrine_14
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_15:
+    label:
+      nl: Vitrine 15
+      en: Display case 15
+    information_location: input/collections/mineralen/vitrines/vitrine_15
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_16:
+    label:
+      nl: Vitrine 16
+      en: Display case 16
+    information_location: input/collections/mineralen/vitrines/vitrine_16
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_17:
+    label:
+      nl: Vitrine 17
+      en: Display case 17
+    information_location: input/collections/mineralen/vitrines/vitrine_17
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_18:
+    label:
+      nl: Vitrine 18
+      en: Display case 18
+    information_location: input/collections/mineralen/vitrines/vitrine_18
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_19:
+    label:
+      nl: Vitrine 19
+      en: Display case 19
+    information_location: input/collections/mineralen/vitrines/vitrine_19
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_20:
+    label:
+      nl: Vitrine 20
+      en: Display case 20
+    information_location: input/collections/mineralen/vitrines/vitrine_20
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_21:
+    label:
+      nl: Vitrine 21
+      en: Display case 21
+    information_location: input/collections/mineralen/vitrines/vitrine_21
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_22:
+    label:
+      nl: Vitrine 22
+      en: Display case 22
+    information_location: input/collections/mineralen/vitrines/vitrine_22
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_23:
+    label:
+      nl: Vitrine 23
+      en: Display case 23
+    information_location: input/collections/mineralen/vitrines/vitrine_23
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_24:
+    label:
+      nl: Vitrine 24
+      en: Display case 24
+    information_location: input/collections/mineralen/vitrines/vitrine_24
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_25:
+    label:
+      nl: Vitrine 25
+      en: Display case 25
+    information_location: input/collections/mineralen/vitrines/vitrine_25
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_26:
+    label:
+      nl: Vitrine 26
+      en: Display case 26
+    information_location: input/collections/mineralen/vitrines/vitrine_26
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  fluorescentie_kast:
+    label:
+      nl: Fluorescentiekast
+      en: Fluorescence cabinet
+    information_location: input/collections/mineralen/vitrines/fluorescentie_kast
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  vitrine_0:
+    label:
+      nl: Mineralen zonder vitrine-locatie
+      en: Minerals without a display location
+    information_location: input/collections/mineralen/vitrines/vitrine_0
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt
+  by_vitrine:
+    label:
+      nl: Mineralen per vitrine in het museum
+      en: Minerals by display case in the museum
+    information_location: input/collections/mineralen/vitrines
+    items: collection_items.csv
+    summary:
+      nl: summary_nl.txt
+      en: summary_en.txt

@@ -20,6 +20,25 @@ class ManifestCreator(ABC):
             raise ValueError(f'Unsupported manifest content type {type}')
         self.type = type
 
+    @abstractmethod
+    def metadata_preprocessing(self, info: pd.Series) -> dict:
+        """
+        Method transforming metadata to dict for export, performing any transformations if necessary.
+        :param info:
+        :return:
+        """
+        raise NotImplementedError()
+
+    @abstractmethod
+    def get_item_info(self, name: str, rename: str, endpoints: pd.DataFrame) -> pd.DataFrame:
+        """
+        Use rename to fetch corresponding images from endpoints dataframe, ready to add as items
+        :param name: name of the manifest
+        :param rename: rename prefix for copying data, should be in form '(inv_number)_(name)'
+        :param endpoints: dataframe with all files uploaded in batch and their uuids, must contain columns ['ID','Origin']
+        :return: mask of endpoint dataframe that have images relating to this manifest
+        """
+        raise NotImplementedError()
 
     def create_manifest(self, info: pd.Series, endpoints: pd.DataFrame, urls: dict, local_id: str) -> Manifest | None:
         """
@@ -93,7 +112,9 @@ class ManifestCreator(ABC):
 
             # If value is a list/tuple: iterate items and create one KeyValueString per item
             if isinstance(value, (list, tuple)):
+                # parts = ", ".join([str(item).strip() for item in value if not is_missing(item)])
                 parts = [str(item).strip() for item in value if not is_missing(item)]
+
                 if not parts:
                     continue
                 kv = KeyValueString(label=label_lang_map, value=parts)
@@ -105,15 +126,6 @@ class ManifestCreator(ABC):
                 kv = KeyValueString(label=label_lang_map, value=value_lang_map)
                 res.append(kv)
         return res
-
-    @abstractmethod
-    def metadata_preprocessing(self, info: pd.Series) -> dict:
-        """
-        Method transforming metadata to dict for export, performing any transformations if necessary.
-        :param info:
-        :return:
-        """
-        raise NotImplementedError()
 
     def add_items(self, manifest: Manifest, items: pd.DataFrame, urls: dict) -> list[str]:
         """
@@ -135,14 +147,3 @@ class ManifestCreator(ABC):
             uuids.append(row.uuid)
             canvases.append(c)
         return uuids
-
-    @abstractmethod
-    def get_item_info(self, name: str, rename: str, endpoints: pd.DataFrame) -> pd.DataFrame:
-        """
-        Use rename to fetch corresponding images from endpoints dataframe, ready to add as items
-        :param name: name of the manifest
-        :param rename: rename prefix for copying data, should be in form '(inv_number)_(name)'
-        :param endpoints: dataframe with all files uploaded in batch and their uuids, must contain columns ['ID','Origin']
-        :return: mask of endpoint dataframe that have images relating to this manifest
-        """
-        raise NotImplementedError()

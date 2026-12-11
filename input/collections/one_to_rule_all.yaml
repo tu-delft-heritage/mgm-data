@@ -1,0 +1,32 @@
+local_collection_id_prefix: "http://localhost:8000/"
+manifest_output_dir: "output/manifests"
+collection_output_dir: "output/collections"
+
+collections:
+  stories:
+    label:
+      nl: "MGM Verhalen"
+      en: "MGM Stories"
+    information_location: "input/collections/stories/stories"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  minerals:
+    label:
+      nl: "Mineralen"
+      en: "Minerals"
+    information_location: "input/collections/mineralen/minerals_overkoepelend"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"
+  mgm:
+    label:
+      nl: "Mineralogisch Geologisch Museum"
+      en: "Mineralogical Geological Museum"
+    information_location: "input/collections/overkoepelend"
+    items: "collection_items.csv"
+    summary:
+      nl: "summary_nl.txt"
+      en: "summary_en.txt"

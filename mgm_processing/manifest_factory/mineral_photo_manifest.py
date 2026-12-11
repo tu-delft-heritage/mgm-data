@@ -34,8 +34,26 @@ def get_rename(filename: str, require_extension: bool = True) -> str | None:
     else:
         return match.group(1)
 
+def replace_fk(s: str | list[str]) -> str | list[str]:
+    replacements = {
+        "FKB": "Fluorescentie Kast Boven",
+        "FKM": "Fluorescentie Kast Midden",
+        "FKO": "Fluorescentie Kast Onder",
+        "FK": "Fluorescentie Kast",
+    }
+    if isinstance(s, str):
+        for k, v in replacements.items():
+            s = s.replace(k, v)
+        return s
+    elif isinstance(s, list):
+        v = [replace_fk(l) for l in s]
+        return v
+    else:
+        raise ValueError(f"Unsupported type {type(s)}")
+
+
 class MineralPhotoManifest(ManifestCreator):
-    rights_notice = '<span>TU Delft Science Centre. <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" title="CC BY-NC-ND 4.0"><img mgm_processing="https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png"/></a></span>'
+    rights_notice = '<span>TU Delft Science Centre. <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" title="CC BY-NC-ND 4.0"><img src="https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png"/></a></span>'
     metadata_labels = {
         "title": {
             "nl": "Naam",
@@ -69,7 +87,7 @@ class MineralPhotoManifest(ManifestCreator):
 
     def metadata_preprocessing(self, info: pd.Series) -> dict:
         title = info["name"]
-        inventory = [info.mgm_nr, info.nat_nr]
+        inventory = [info.mgm_nr, ("RGM. " + str(info.nat_nr))] if not is_missing(info.nat_nr) else [info.mgm_nr]
         location = info.location
         country_of_origin = info.country
         museum_place = info.vitrine
@@ -95,7 +113,7 @@ class MineralPhotoManifest(ManifestCreator):
             "title": title,
             "inventory": inventory,
             "location": location_together,
-            "museum_place": museum_place,
+            "museum_place": replace_fk(museum_place) if not is_missing(museum_place) else museum_place,
             "classification": classification,
             "materials": materials,
             "rights": self.rights_notice,

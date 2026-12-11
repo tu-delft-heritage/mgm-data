@@ -1,0 +1,5 @@
+filename,id,type,folder_from_output
+stories.json,http://example.org/iiif/1,collection,
+minerals.json,http://example.org/iiif/1,collection,
+expeditieverslagen.json,http://example.org/iiif/1,collection,
+
